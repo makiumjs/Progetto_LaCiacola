@@ -12,21 +12,21 @@
 /CONTRIBUTING.md           @makiumjs
 /COMANDI_GIT.md            @makiumjs
 
-# Feature Team 1 — Storia, Borgo Medievale e Mura Veneziane (Scrum Master: Di Dato)
-/storia.html               @lorenzodidato-a11y
-/docs/*team1*              @lorenzodidato-a11y
+# Feature Team 1 — Storia, Borgo Medievale e Mura Veneziane (Sprint 2 SM: De Marzo)
+/storia.html               @Opossum005 @lorenzodidato-a11y
+/docs/*team1*              @Opossum005 @lorenzodidato-a11y
 
-# Feature Team 2 — Musei, Galleria Rizzarda e Teatro (Scrum Master: Corso)
-/musei.html                @orsoCorso
-/docs/*team2*              @orsoCorso
+# Feature Team 2 — Musei, Galleria Rizzarda e Teatro (Sprint 2 SM: Xing)
+/musei.html                @magikoDih
+/docs/*team2*              @magikoDih
 
-# Feature Team 3 — Eventi, Palio di Feltre e Tradizioni (Scrum Master: Pizzolon)
-/eventi.html               @albertopizzolon-roma
-/docs/*team3*              @albertopizzolon-roma
+# Feature Team 3 — Eventi, Palio di Feltre e Tradizioni (Sprint 2 SM: Fongaro)
+/eventi.html               @davidefongaro
+/docs/*team3*              @davidefongaro
 
-# Feature Team 4 — Mobilità, Parcheggi e Servizi (Scrum Master: Facchin)
-/mobilita.html             @WorseThanEpstine
-/docs/*team4*              @WorseThanEpstine
+# Feature Team 4 — Mobilità, Parcheggi e Servizi (Sprint 2 SM: Bordin)
+/mobilita.html             @Brodin67
+/docs/*team4*              @Brodin67
 
 # Hub Comune e Foglio di Stile Condiviso (Coordinamento Scrum Master)
 /index.html                @lorenzodidato-a11y @orsoCorso @albertopizzolon-roma @WorseThanEpstine
